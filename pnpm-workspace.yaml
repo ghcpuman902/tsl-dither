@@ -8,3 +8,5 @@ allowBuilds:
 overrides:
   '@types/react': 19.2.18
   '@types/react-dom': 19.2.4
+  # 2026-12-21 security: GHSA-w3gc-668g-rf8f cross-spawn < 7.1.1
+  cross-spawn@7: ^7.1.1
